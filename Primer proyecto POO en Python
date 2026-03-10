@@ -1,0 +1,39 @@
+# Clase Producto
+class Producto:
+
+    # Constructor
+    def __init__(self, nombre, precio, cantidad):
+        self.nombre = nombre
+        self.precio = precio
+        self.cantidad = cantidad
+
+    # Método para mostrar información del producto
+    def mostrar_producto(self):
+        print("Nombre:", self.nombre)
+        print("Precio:", self.precio)
+        print("Cantidad:", self.cantidad)
+
+    # Método para calcular el valor total del inventario
+    def valor_total(self):
+        total = self.precio * self.cantidad
+        return total
+
+
+# Crear objetos (productos)
+producto1 = Producto("Laptop", 15000, 5)
+producto2 = Producto("Mouse", 250, 20)
+producto3 = Producto("Teclado", 600, 10)
+
+
+# Mostrar información de los productos
+print("Producto 1")
+producto1.mostrar_producto()
+print("Valor total:", producto1.valor_total())
+
+print("\nProducto 2")
+producto2.mostrar_producto()
+print("Valor total:", producto2.valor_total())
+
+print("\nProducto 3")
+producto3.mostrar_producto()
+print("Valor total:", producto3.valor_total())
